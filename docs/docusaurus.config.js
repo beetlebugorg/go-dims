@@ -45,7 +45,7 @@ const config = {
     [
       './kit/plugin.js',
       {
-        menuUrl: 'https://beetlebug.org/go-dims/',
+        menu: {url: 'https://beetlebug.org/go-dims/', glyph: 'gd', name: 'go-dims', note: 'Image server in Go'},
         glyph: 'gd',
         name: 'go-dims',
         links: [

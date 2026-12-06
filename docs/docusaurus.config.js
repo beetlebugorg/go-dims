@@ -41,6 +41,22 @@ const config = {
     locales: ['en'],
   },
 
+  plugins: [
+    [
+      './kit/plugin.js',
+      {
+        menuUrl: 'https://beetlebug.org/go-dims/',
+        glyph: 'gd',
+        name: 'go-dims',
+        links: [
+          {href: '/', label: 'Docs', keep: true},
+          {href: 'https://github.com/beetlebugorg/go-dims', label: 'GitHub'},
+        ],
+        sibs: [{href: 'https://beetlebug.org/mod_dims/', label: 'mod_dims'}],
+      },
+    ],
+  ],
+
   presets: [
     [
       'classic',
@@ -67,6 +83,9 @@ const config = {
     ({
       // Replace with your project's social card
       image: 'img/image.jpg',
+      colorMode: {
+        respectPrefersColorScheme: true,
+      },
       navbar: {
         title: 'go-dims',
         logo: {

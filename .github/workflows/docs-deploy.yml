@@ -4,7 +4,8 @@ on:
   push:
     paths:
       - 'docs/**'
-      - 'docs-deploy.yml'
+      - '.github/workflows/docs-deploy.yml'
+      - '.github/pages-404.html'
     branches:
       - main
 
@@ -33,6 +34,8 @@ jobs:
       - name: Build website
         run: npm run build
 
+      - name: Add the 404 page of the lamplighter
+        run: cp "$GITHUB_WORKSPACE/.github/pages-404.html" "$GITHUB_WORKSPACE/docs/build/404.html"
       - name: Upload Build Artifact
         uses: actions/upload-pages-artifact@v3
         with:

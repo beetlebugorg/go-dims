@@ -27,11 +27,11 @@ Compose, AWS Lambda environment variables, etc.).
 
     Configuration is organized into logical sections. Each section has its own detailed documentation:
 
-- [📌 General Configuration](./general): Logging, error images, timeouts, and runtime behavior.
-- [🧠 Cache Control](./cache-control): HTTP cache headers like `Cache-Control`, `Expires`, and `Last-Modified`.
-- [🧪 Image Compression](./image-compression): JPEG, PNG, and WebP output tuning.
-- [📡 Image Sources](./image-sources): Configure sources like HTTP, S3, and local files.
-- [🚚 Migrating from mod_dims](./mod-dims): Migration guide for mod_dims users.
+- [📌 General Configuration](./general.md): Logging, error images, timeouts, and runtime behavior.
+- [🧠 Cache Control](./cache-control.md): HTTP cache headers like `Cache-Control`, `Expires`, and `Last-Modified`.
+- [🧪 Image Compression](./image-compression.md): JPEG, PNG, and WebP output tuning.
+- [📡 Image Sources](./image-sources.md): Configure sources like HTTP, S3, and local files.
+- [🚚 Migrating from mod_dims](./mod-dims.md): Migration guide for mod_dims users.
 
 :::tip Tips
 

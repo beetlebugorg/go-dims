@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'docs/**'
+      - 'site.fm'
       - '.github/workflows/docs-deploy.yml'
       - '.github/pages-404.html'
     branches:
@@ -11,35 +12,33 @@ on:
 
 jobs:
   build:
-    defaults:
-      run:
-        working-directory: ./docs
-
-    name: Build Docusaurus
+    name: Build the site
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-node@v4
+      # The model of the search by meaning: the build reuses the last one
+      # when the text changes little.
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: docs/package-lock.json
+          path: .fm-cache
+          key: fm-cache-${{ github.run_id }}
+          restore-keys: fm-cache-
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Build website
-        run: npm run build
+      # The site of site.fm, built by Flight Manual into _site/.
+      - uses: beetlebugorg/flight-manual@521dedf354aa6a7d41977e7c3745f638d44a30d4 # v1.0.0-alpha.2
+        with:
+          args: -strict
+          check: true
 
       - name: Add the 404 page of the lamplighter
-        run: cp "$GITHUB_WORKSPACE/.github/pages-404.html" "$GITHUB_WORKSPACE/docs/build/404.html"
+        run: cp "$GITHUB_WORKSPACE/.github/pages-404.html" "$GITHUB_WORKSPACE/_site/404.html"
       - name: Upload Build Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: docs/build
+          path: _site
 
   deploy:
     name: Deploy to GitHub Pages

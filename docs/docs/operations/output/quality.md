@@ -23,7 +23,7 @@ Adjust the output quality (compression level) for lossy formats like JPEG and We
 
 ## Example
 
-#### Set JPEG quality to 25:
+### Set JPEG quality to 25:
 
 Original image on the left, quality 25 on the right. Original is 4KB, quality 25 is 1KB.
 

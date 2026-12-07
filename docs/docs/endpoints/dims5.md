@@ -27,14 +27,14 @@ From the [Getting Started](../installation.md) guide:
 
 | Parameter   | Value             | Description                                              |
 |-------------|-------------------|----------------------------------------------------------|
-| `commands`  | `resize/100x100`  | One or more [operations](../operations), slash-separated |
+| `commands`  | `resize/100x100`  | One or more [operations](../operations/index.md), slash-separated |
 
 ### Query String
 
 | Parameter  | Value                           | Description                                                                       |
 |------------|---------------------------------|-----------------------------------------------------------------------------------|
 | `url`      | `https://images.pexels.com/...` | The image to manipulate                                                           |
-| `sig`      | `6d3dcb6...`                    | [Signature](../configuration/signing) to verify the request                       |
+| `sig`      | `6d3dcb6...`                    | [Signature](../configuration/signing.md) to verify the request                       |
 | `download` | `1` (optional)                  | Forces the image to download instead of displaying inline (`Content-Disposition`) |
 
 ## ♻️ Conditional Requests

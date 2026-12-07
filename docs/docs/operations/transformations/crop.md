@@ -27,14 +27,14 @@ Crop an image to a specific region using width, height, and optional x/y offsets
 
 ## Examples
 
-#### Crop a 256x100 region, offset by 0 pixels horizontally and 120 pixels vertically:
+### Crop a 256x100 region, offset by 0 pixels horizontally and 120 pixels vertically:
 
 ![Listing 1 - resize/256x256^/crop/256x100+0+120](../../assets/crop256x100+0+120.jpg "Listing 1")
 ```
 /v5/resize/256x256^/crop/256x100+0+120/?url=pexels-photo-1539116.jpeg
 ```
 
-#### Center crop a 512×256 region (using a vertical offset of 25%):
+### Center crop a 512×256 region (using a vertical offset of 25%):
 
 ![Listing 2 - crop/512x256+0+25%](../../assets/crop512x256+0+25.jpg "Listing 2")
 ```

@@ -23,7 +23,7 @@ This command applies a tone curve.
 
 ## Common Examples
 
-#### Brighten at 5, contrast at 20:
+### Brighten at 5, contrast at 20:
 
 ```
 /v5/brightness/5x20/?url=pexels-photo-1539116.jpeg
@@ -34,7 +34,7 @@ Original on the left, brightened and contrast increased on the right:
 ![Original](../../assets/original128x.jpg)
 ![Brightness +20, Contrast +10](../../assets/brightness5x20.jpg)
 
-#### Brightness decreased, contrast increased:
+### Brightness decreased, contrast increased:
 
 ```
 /v5/brightness/-5x5/?url=pexels-photo-1539116.jpeg

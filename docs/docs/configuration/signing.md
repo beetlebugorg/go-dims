@@ -1,5 +1,5 @@
---- 
-sidebar_position: 5 
+---
+sidebar_position: 5
 ---
 
 # Signing
@@ -14,7 +14,7 @@ If you encounter signature mismatch errors, double-check that:
 - The signing key matches exactly on both sides 
 - The signing algorithm is consistent
 
-The construction is described in [`/v5`](../endpoints/dims5.md#-signing), with an implementation in four languages.
+The construction is described in [`/v5`](../endpoints/dims5.md#🔐-signing), with an implementation in four languages.
 
 ---
 

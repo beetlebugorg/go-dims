@@ -26,7 +26,7 @@ Note: Subtle angles are supported, but changes below 1 degree are rarely noticea
 
 ## Examples
 
-#### Rotate the image 90 degrees clockwise:
+### Rotate the image 90 degrees clockwise:
 
 ```
 /v5/rotate/90/?url=pexels-photo-1539116.jpeg
@@ -34,7 +34,7 @@ Note: Subtle angles are supported, but changes below 1 degree are rarely noticea
 
 ![Rotate 90](../../assets/rotate90.jpg)
 
-#### Rotate 45 degrees counter-clockwise:
+### Rotate 45 degrees counter-clockwise:
 
 
 ```

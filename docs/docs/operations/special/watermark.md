@@ -32,7 +32,7 @@ This operation applies an image watermark by:
 
 ## Example
 
-#### Overlay a watermark scaled to 25% of the base image’s size, positioned at the southeast corner:
+### Overlay a watermark scaled to 25% of the base image’s size, positioned at the southeast corner:
 
 ```
 /v5/watermark/1,.25,se?url=pexels-photo-1539116.jpeg&overlay=hex-lab.svg

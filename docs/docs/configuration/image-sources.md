@@ -14,7 +14,7 @@ A source with a scheme prefix goes to the backend that owns the scheme:
 
 A source without a scheme prefix, such as `cat.jpg`, goes to the default backend.
 
-### `DIMS_DEFAULT_SOURCE_BACKEND`
+## `DIMS_DEFAULT_SOURCE_BACKEND`
 
 - **Default:** `http`
 

@@ -20,7 +20,7 @@ Convert the image to grayscale by removing all color information.
 
 ## Example
 
-#### Convert an image to grayscale:
+### Convert an image to grayscale:
 
 ```
 /v5/grayscale/true?url=pexels-photo-1539116.jpeg

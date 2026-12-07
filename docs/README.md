@@ -1,41 +1,12 @@
 # Website
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+[Flight Manual](https://beetlebug.org/flight-manual/) builds this website from `site.fm` at the top of the repository. The pages are in `docs/`. The order of the menu is in `site.fm`.
 
-### Installation
+From the top of the repository:
 
-```
-$ yarn
-```
-
-### Local Development
-
-```
-$ yarn start
+```sh
+flight-manual serve              # a local server that builds again on each change
+flight-manual build -strict _site
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-### Build
-
-```
-$ yarn build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-### Deployment
-
-Using SSH:
-
-```
-$ USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```
-$ GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+The workflow `docs-pr.yml` builds the site for each pull request, and `docs-deploy.yml` deploys it to GitHub Pages from `main`.

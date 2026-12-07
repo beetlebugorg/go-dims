@@ -22,7 +22,7 @@ Generate a thumbnail version of the image, fitting it into the specified boundin
 
 Compare a standard resize with a thumbnail resize on the same image:
 
-#### Thumbnail to 200×200 — image is cropped to fill exact box.
+### Thumbnail to 200×200 — image is cropped to fill exact box.
 
 ```
 /v5/thumbnail/200x200/?url=pexels-photo-1539116.jpeg
@@ -31,7 +31,7 @@ Compare a standard resize with a thumbnail resize on the same image:
 ![Thumbnail Example](../../assets/thumbnail200x200.jpg)
 
 
-#### Resize to 200×200 — image fits within bounds, but may not fill box completely.
+### Resize to 200×200 — image fits within bounds, but may not fill box completely.
 
 ```
 /v5/resize/200x200/?url=pexels-photo-1539116.jpeg

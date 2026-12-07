@@ -21,7 +21,7 @@ Flip an image horizontally, vertically, or both.
 
 ## Examples
 
-#### Horizontal Flip
+### Horizontal Flip
 
 ```
 /v5/flipflop/horizontal/?url=pexels-photo-1539116.jpeg
@@ -31,7 +31,7 @@ Flip an image horizontally, vertically, or both.
 
 Image mirrored horizontally (left-to-right).
 
-#### Vertical Flip
+### Vertical Flip
 
 ```
 /v5/flipflop/vertical/?url=pexels-photo-1539116.jpeg
@@ -41,7 +41,7 @@ Image mirrored horizontally (left-to-right).
 
 Image mirrored vertically (top-to-bottom).
 
-#### Flip Both Directions
+### Flip Both Directions
 
 ```
 /v5/flipflop/horizontal/flipflop/vertical/?url=pexels-photo-1539116.jpeg

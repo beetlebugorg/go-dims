@@ -27,11 +27,11 @@ exactly match the specified dimensions, which may result in stretching or squish
 
 ## Examples
 
-#### Forced Resize (with `!`)
+### Forced Resize (with `!`)
 
 ![Listing 1 - resize/100x100!](../../assets/resize100x100exclamation.jpg "Listing 1")
 
-#### Proportional Resize (no `!`)
+### Proportional Resize (no `!`)
 
 ![Listing 2 - resize/100x100](../../assets/resize100x100.jpg "Listing 2")
 

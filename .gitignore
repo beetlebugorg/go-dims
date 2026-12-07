@@ -31,3 +31,7 @@ devmedia/
 
 # Local review/design notes
 specs/
+
+# Flight Manual: the site and the cache of the model of the search by meaning.
+_site/
+.fm-cache/

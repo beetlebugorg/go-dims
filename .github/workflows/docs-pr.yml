@@ -4,34 +4,30 @@ on:
   pull_request:
     paths:
       - 'docs/**'
+      - 'site.fm'
       - 'docs-pr.yml'
     branches:
       - main
-
-defaults:
-  run:
-    working-directory: ./docs
 
 jobs:
   test-deploy:
     name: Build Documentation
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: ./docs
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-node@v4
+      # The model of the search by meaning: the build reuses the last one
+      # when the text changes little.
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: docs/package-lock.json
+          path: .fm-cache
+          key: fm-cache-${{ github.run_id }}
+          restore-keys: fm-cache-
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Test build website
-        run: npm run build
+      # The site of site.fm, built by Flight Manual into _site/.
+      - uses: beetlebugorg/flight-manual@521dedf354aa6a7d41977e7c3745f638d44a30d4 # v1.0.0-alpha.2
+        with:
+          args: -strict
+          check: true

@@ -1,0 +1,60 @@
+# The docs site of go-dims, built by Flight Manual:
+#
+#   flight-manual build -strict _site
+#
+# The page paths keep the URLs of the old Docusaurus site, and the menu
+# keeps its order. The plugin docs/fm/docusaurus.tcl reads the front
+# matter and the admonitions of the pages.
+format  1
+title   go-dims
+url     https://beetlebug.org/go-dims/
+description {go-dims is a fast HTTP service for image processing on the fly, written in Go with libvips, and compatible with the DIMS API of mod_dims.}
+repo    https://github.com/beetlebugorg/go-dims
+style   docs/fm/style
+panel   1
+plugins docs/fm/docusaurus.tcl
+allow   file
+icons   {docs/fm/favicon.svg}
+assets {
+    docs/static/img  img
+    docs/static/kit  kit
+    docs/docs/assets docs-assets
+}
+pages {
+    docs/docs/Introduction.md  ""  "go-dims"
+    docs/docs/installation.md  installation/  "Installation"
+    group {Configuration}
+    docs/docs/configuration/index.md  configuration/  "Configuration"
+    docs/docs/configuration/general.md  configuration/general/  "General Settings"
+    docs/docs/configuration/cache-control.md  configuration/cache-control/  "Cache Control"
+    docs/docs/configuration/image-compression.md  configuration/image-compression/  "Image Compression"
+    docs/docs/configuration/image-sources.md  configuration/image-sources/  "Image Sources"
+    docs/docs/configuration/mod-dims.md  configuration/mod-dims/  "Migrating from mod_dims"
+    docs/docs/configuration/signing.md  configuration/signing/  "Signing"
+    group {Endpoints}
+    docs/docs/endpoints/index.md  endpoints/  "Endpoints"
+    docs/docs/endpoints/dims5.md  endpoints/dims5/  "/v5"
+    docs/docs/endpoints/health.md  endpoints/health/  "/healthz"
+    group {Operations}
+    docs/docs/operations/index.md  operations/  "Supported Operations"
+    group {Operations/Transformations}
+    docs/docs/operations/transformations/resize.md  operations/transformations/resize/  "Resize"
+    docs/docs/operations/transformations/crop.md  operations/transformations/crop/  "Crop"
+    docs/docs/operations/transformations/thumbnail.md  operations/transformations/thumbnail/  "Thumbnail"
+    docs/docs/operations/transformations/flipflop.md  operations/transformations/flipflop/  "Flip Flop"
+    docs/docs/operations/transformations/rotate.md  operations/transformations/rotate/  "Rotate"
+    docs/docs/operations/transformations/legacy_thumbnail.md  operations/transformations/legacy_thumbnail/  "Legacy Thumbnail"
+    group {Operations/Adjustments}
+    docs/docs/operations/adjustments/autolevel.md  operations/adjustments/autolevel/  "Autolevel"
+    docs/docs/operations/adjustments/sharpen.md  operations/adjustments/sharpen/  "Sharpen"
+    docs/docs/operations/adjustments/brightness.md  operations/adjustments/brightness/  "Brightness"
+    docs/docs/operations/adjustments/grayscale.md  operations/adjustments/grayscale/  "Grayscale"
+    docs/docs/operations/adjustments/invert.md  operations/adjustments/invert/  "Invert"
+    docs/docs/operations/adjustments/sepia.md  operations/adjustments/sepia/  "Sepia"
+    group {Operations/Output}
+    docs/docs/operations/output/format.md  operations/output/format/  "Format"
+    docs/docs/operations/output/quality.md  operations/output/quality/  "Quality"
+    docs/docs/operations/output/strip.md  operations/output/strip/  "Strip"
+    group {Operations/Special}
+    docs/docs/operations/special/watermark.md  operations/special/watermark/  "Watermark"
+}

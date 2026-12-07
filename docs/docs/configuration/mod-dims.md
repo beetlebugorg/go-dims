@@ -8,7 +8,7 @@ Migrating from `mod-dims` to `go-dims` is straightforward. Most settings have ei
 
 ---
 
-### `DimsClient`
+## `DimsClient`
 
 The `DimsClient` directive has been removed. Each of its options is now configured globally via environment variables.
 
